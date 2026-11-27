@@ -11,7 +11,7 @@ I’m a software engineer with 2 years of professional experience at Capgemini, 
 
 ## Featured work
 
-### 1. [TYN Release Evidence Agent](https://github.com/NEH073/tyn-release-evidence-agent)
+### 1. [AI-Powered Release Readiness & Evidence Agent](https://github.com/NEH073/ai-release-readiness-evidence-agent-)
 An evidence-grounded release-readiness agent that investigates Jira issues, comments, and relationships to assess software release requirements. It produces requirement-level decisions and an auditable assessment report, including an explicit insufficient-evidence outcome.
 
 **Built with:** Python 3.12 · LangGraph · LangChain · Gemini · Jira Cloud · Pytest
