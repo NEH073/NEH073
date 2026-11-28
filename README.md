@@ -1,82 +1,89 @@
-# Neha R | AI Engineer & Software Engineer
+# Neha R
+### Software Engineer | Python Backend | Generative AI
 
-Building reliable Python applications, AI agents, and backend systems.
+I build Python applications and practical AI-powered workflows, with a focus on reliable APIs, agent orchestration, and evidence-grounded LLM applications.
 
-I’m a software engineer with 2 years of professional experience at Capgemini, focused on Python backend development and practical Generative AI engineering. I enjoy turning ambiguous problems into structured workflows, well-designed APIs, and testable applications.
+I have around **2 years of professional software engineering experience at Capgemini**, working across backend development and Generative AI applications.
 
-- **Focus:** AI agents, LLM applications, Python backend engineering
-- **Core stack:** Python, FastAPI, LangGraph, LangChain, Gemini, React, PostgreSQL
-- **Engineering practices:** REST API design, structured outputs, automated testing, Docker, CI
-- **Location:** Bengaluru, India
+- **Core:** Python, FastAPI, REST APIs, SQL, PostgreSQL
+- **AI engineering:** LLM integration, RAG, LangChain, LangGraph, Gemini, tool calling
+- **Application development:** React, Pydantic, SQLAlchemy
+- **Engineering practices:** Pytest, Docker, GitHub Actions, API validation
 
-## Featured work
-
-### 1. [AI-Powered Release Readiness & Evidence Agent](https://github.com/NEH073/ai-release-readiness-evidence-agent-)
-An evidence-grounded release-readiness agent that investigates Jira issues, comments, and relationships to assess software release requirements. It produces requirement-level decisions and an auditable assessment report, including an explicit insufficient-evidence outcome.
-
-**Built with:** Python 3.12 · LangGraph · LangChain · Gemini · Jira Cloud · Pytest
-
-**Engineering highlights**
-- Dataset-scoped Jira retrieval and evidence investigation
-- Structured decision validation and conservative failure handling
-- Bounded retries, pagination, and assessment trace artifacts
-- **43 tests passing** in the latest recorded test run
-
-### 2. [Event Deep Research](https://github.com/NEH073/event-deep-research)
-A multi-step research system that discovers company information, crawls web sources, extracts events, merges duplicates, and produces a structured chronology.
-
-**Built with:** Python · LangGraph · LangChain · Tavily · Firecrawl · Pydantic
-
-**Engineering highlights**
-- Supervisor-based workflow orchestration
-- Specialized research, crawling, chunk-processing, and merge workflows
-- Structured event extraction and deduplication
-
-### 3. [Customer Churn Prediction](https://github.com/NEH073/customer-churn-prediction)
-A machine learning project that estimates telecom customer churn risk, with an interactive Streamlit application and a FastAPI prediction API.
-
-**Built with:** Python · Pandas · Scikit-learn · FastAPI · Streamlit · Docker
-
-**Engineering highlights**
-- Reproducible preprocessing and stratified model evaluation
-- Class-imbalance handling and decision-threshold experiments
-- Interactive prediction interface and API-based inference
-
-### 4. [Enterprise Incident Management](https://github.com/NEH073/enterprise-incident-management)
-A full-stack incident management application with user and admin workflows, secure authentication, and incident lifecycle operations.
-
-**Built with:** React · FastAPI · PostgreSQL · SQLAlchemy · JWT · Docker Compose
-
-**Engineering highlights**
-- REST APIs for incident creation, updates, filtering, and assignment
-- JWT authentication and role-based authorization
-- Docker Compose setup and GitHub Actions CI
-- **10 backend tests passing** in the documented test run
-
-## Technical toolkit
-
-| Area | Technologies |
-|---|---|
-| Languages | Python, JavaScript, SQL |
-| Backend | FastAPI, REST APIs, SQLAlchemy, Pydantic |
-| Frontend | React, HTML, CSS |
-| AI engineering | Gemini, LLM APIs, LangChain, LangGraph, RAG, AI agents |
-| Data & ML | PostgreSQL, MongoDB, Pandas, NumPy, Scikit-learn |
-| Quality & delivery | Pytest, Docker, Git, GitHub Actions |
-
-## How I approach engineering
-
-- Prefer clear, modular designs over unnecessary complexity.
-- Validate inputs and model outputs with explicit schemas.
-- Treat missing evidence as unknown rather than inventing certainty.
-- Test important behavior, authorization boundaries, and failure paths.
-- Document setup, architecture, trade-offs, and known limitations.
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/neha-r-006735253)
-- [GitHub repositories](https://github.com/NEH073?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/neha-r-006735253/) · [Repositories](https://github.com/NEH073?tab=repositories)
 
 ---
 
-*Interested in AI Engineer, GenAI Engineer, and Python Backend opportunities.*
+## Featured projects
+
+### 1. [AI-Powered Release Readiness & Evidence Agent](https://github.com/NEH073/ai-release-readiness-evidence-agent-)
+**Python · LangGraph · Gemini · Jira REST API · Pytest**
+
+An evidence-grounded agent that investigates Jira issues, comments, and linked work items to assess software release requirements.
+
+- Uses scoped Jira tools to retrieve release evidence.
+- Evaluates each requirement as `PASS`, `FAIL`, or `INSUFFICIENT_EVIDENCE`.
+- Applies conservative decision rules so missing evidence is not treated as success.
+- Produces a Markdown assessment report and JSON investigation trace.
+- **43 tests passed** in the latest documented test run.
+
+### 2. [Event Deep Research](https://github.com/NEH073/event-deep-research)
+**Python · LangGraph · LangChain · Tavily · Firecrawl · Pydantic**
+
+A multi-stage research workflow that searches web sources, extracts page content, identifies events, and merges duplicate or overlapping findings into a structured chronology.
+
+- Supervisor-based workflow orchestration.
+- Separate research, crawling, chunk-processing, and merge workflows.
+- Structured event extraction and deduplication.
+
+### 3. [Enterprise Incident Management](https://github.com/NEH073/enterprise-incident-management)
+**React · FastAPI · PostgreSQL · SQLAlchemy · JWT · Docker**
+
+A full-stack incident management application with user and admin workflows.
+
+- REST APIs for incident creation, updates, filtering, and assignment.
+- JWT authentication and role-based authorization.
+- Docker Compose development setup and GitHub Actions CI.
+- **10 backend tests passed** in the documented test run.
+
+### 4. [Customer Churn Prediction](https://github.com/NEH073/customer-churn-prediction)
+**Python · Pandas · Scikit-learn · PyTorch · FastAPI · Streamlit**
+
+A telecom churn prediction project with model comparisons, a Streamlit interface, and a FastAPI inference endpoint.
+
+- Compared Logistic Regression, Random Forest, and a PyTorch neural network.
+- Evaluated precision, recall, and F1-score with class-imbalance considerations.
+- [Try the Streamlit demo](https://customer-churn-prediction-csqj96dngmlavnwust3gsg.streamlit.app/).
+
+### 5. [SevaSathi – AI-Assisted Certificate Workflow](https://github.com/NEH073/sevasathi-ai-certificate-workflow)
+**React · TypeScript · FastAPI · PostgreSQL · Pydantic**
+
+A Kannada-first workflow prototype for organizing certificate applications, document scrutiny, field-verification reports, and human-reviewed decisions.
+
+> Demonstration project only. It is not an official government service and has no live government-system integration.
+
+---
+
+## Technical toolkit
+
+| Area | Tools |
+|---|---|
+| Languages | Python, JavaScript, TypeScript, SQL |
+| Backend | FastAPI, REST APIs, Pydantic, SQLAlchemy |
+| AI / GenAI | Gemini, LangChain, LangGraph, RAG, embeddings, tool calling |
+| Frontend | React, HTML, CSS |
+| Data | PostgreSQL, pgvector, MongoDB, Pandas, NumPy |
+| Quality & delivery | Pytest, Docker, Git, GitHub Actions |
+
+## Engineering principles
+
+- Design small, understandable components with clear responsibilities.
+- Validate API inputs and model outputs with explicit schemas.
+- Ground AI-generated answers in retrieved evidence where possible.
+- Treat missing or conflicting evidence explicitly instead of guessing.
+- Test important behavior and failure paths, not only happy paths.
+- Document setup steps, assumptions, trade-offs, and limitations.
+
+---
+
+*Open to AI Engineer, GenAI Engineer, and Python Backend opportunities.*
