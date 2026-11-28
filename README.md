@@ -55,10 +55,10 @@ A telecom churn prediction project with model comparisons, a Streamlit interface
 - Evaluated precision, recall, and F1-score with class-imbalance considerations.
 - [Try the Streamlit demo](https://customer-churn-prediction-csqj96dngmlavnwust3gsg.streamlit.app/).
 
-### 5. [SevaSathi – AI-Assisted Certificate Workflow](https://github.com/NEH073/sevasathi-ai-certificate-workflow)
+### 5. [SevaSathi – Certificate Workflow Prototype](https://github.com/NEH073/sevasathi-ai-certificate-workflow)
 **React · TypeScript · FastAPI · PostgreSQL · Pydantic**
 
-A Kannada-first workflow prototype for organizing certificate applications, document scrutiny, field-verification reports, and human-reviewed decisions.
+A Kannada-first workflow prototype with preliminary rule-based document checks, field-verification reporting, and human-reviewed decisions.
 
 > Demonstration project only. It is not an official government service and has no live government-system integration.
 
